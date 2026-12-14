@@ -7,7 +7,7 @@ import { BrowserRouter } from 'react-router-dom'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename='/protfolio/'>
+    <BrowserRouter basename='/portfolio-/'>
           <App />
     </BrowserRouter>
   </StrictMode>
