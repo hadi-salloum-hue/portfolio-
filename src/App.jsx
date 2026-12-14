@@ -53,7 +53,9 @@ function App() {
                     { skill: "HTML5", percentage: 95 },
                     { skill: "CSS3", percentage: 85 },
                     { skill: "Javascript", percentage: 90 },
-                    { skill: "React", percentage: 90 }
+                    { skill: "Typecript", percentage: 90 },
+                    { skill: "React", percentage: 90 },
+                    { skill: "Next.JS", percentage: 50 }
                   ]}
                   theme={theme}
                   setTheme={setTheme}
@@ -68,6 +70,7 @@ function App() {
                     {
                       title: "Self- Taught Frontend Developer", desc: "Started learning web development independently, mastering HTML, CSS, and JavaScript through online resources and personal projects. "
                     },
+                    { title: "Next.JS Developer", desc: "Focused on learning Next.js, exploring App Router, file-based routing, server-side rendering, data fetching, and building dynamic, responsive web applications through real-world projects. " },
                     { title: "React Developer", desc: "Dived into React, learning components, hooks, React Router, and state management while building real-world projects. " },
                     { title: "Bootstrap & Responsive Design", desc: "Learned Bootstrap framework and responsive design principles, building multiple projects with clean and mobile-friendly layouts." },
                     { title: "Tailwind CSS & Modern UI", desc: "Adopted Tailwind CSS and Framer Motion to build modern, animated, and polished user interfaces." }

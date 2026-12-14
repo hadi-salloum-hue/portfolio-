@@ -22,7 +22,7 @@ const Social = [
     },
     {
         icon: <FaLinkedinIn className="text-[#0C96E2]" />,
-        href: "#"
+        href: "https://www.linkedin.com/in/eng-hadi-alsalloum"
     },
 ];
 

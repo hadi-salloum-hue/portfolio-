@@ -47,12 +47,12 @@ const Education = ({ h2, p, Features, tocontact, work, decsription }) => {
 
       {/* الصورة أسفل اليسار */}
       <motion.img
-        initial={{ x: 100, opacity: 0 }}
+        initial={{ x: 100, opacity: 0}}
         whileInView={{ x: 0, opacity: 1 }}
         transition={{ duration: 1 }}
         src={LeftBottom}
         alt=""
-        className="hidden lg:block relative  bottom-0 top-142 w-32 lg:w-40"
+        className="hidden lg:block relative  bottom-0 top-177 w-32 lg:w-40"
       />
 
       <div className="mx-auto max-w-350">

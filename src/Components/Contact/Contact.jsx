@@ -10,7 +10,7 @@ const contactInfo = [
     {
         icon: <FaEnvelope />,
         title: "Email me",
-        value: "hhood5916@gmail.com",
+        value: "Hadialsalloumjobs@gmail.com",
     },
     {
         icon: <FaMapMarkerAlt />,
