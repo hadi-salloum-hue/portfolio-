@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://hadi-salloum-hue.github.io/protfolio/",
+  "homepage": "https://hadi-salloum-hue.github.io/portfolio-/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
