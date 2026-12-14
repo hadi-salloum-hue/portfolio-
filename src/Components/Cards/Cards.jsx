@@ -7,6 +7,7 @@ import Cozy from "../../../public/Cozy-Shope.png"
 import EduPress from "../../../public/EduPress.png"
 import Flora from "../../../public/Flora.png"
 import Flags from "../../../public/Flags.png"
+ 
 
 export const Projects = [
   {
